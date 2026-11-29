@@ -31,7 +31,12 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+
+# test screenshots and dump xml
+*.png
+*.xml
 
 # typescript
 *.tsbuildinfo
@@ -39,3 +44,10 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# editor & ide
+.vscode/
+
+# supabase temp
+supabase/.temp/
+*.log
