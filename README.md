@@ -4,6 +4,34 @@ The official field-service technician and delivery partner mobile application fo
 
 ---
 
+## 🎉 Today's Update — Hyperlocal Nearest-Partner Dispatch Engine
+
+We have successfully achieved end-to-end **orderable services with hyperlocal nearest-partner wave dispatching**:
+- **Nearest-Partner Search**: When a customer places an order, the dispatch engine searches for the nearest online partner within the service location radius.
+- **Automatic Cascade on Pass/Timeout**: If the nearest partner taps **PASS** or lets the dispatch wave expire, the engine automatically advances to the next nearest available partner in the area, continuing wave-by-wave until a partner accepts.
+- **Atomic Acceptance & Live Navigation**: Once a partner taps **ACCEPT JOB NOW**, the order is atomically locked to that partner, the customer's booking updates in real time, and the partner is guided to the doorstep via Mapbox Live GPS.
+
+### Relevant Screenshots
+
+| Partner Dispatch Wave 1 | Partner Active Job (Mapbox GPS) | Customer Assigning Partner | Customer Upcoming Bookings | Customer Booking Confirmed |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Partner Dispatch Wave 1](docs/screenshots/partner-dispatch-wave1.jpg) | ![Partner Active Job Mapbox](docs/screenshots/partner-active-job-mapbox.jpg) | ![Customer Assigning Partner](docs/screenshots/customer-assigning-partner.jpg) | ![Customer Upcoming Bookings](docs/screenshots/customer-upcoming-bookings.jpg) | ![Customer Booking Successful](docs/screenshots/customer-booking-successful.jpg) |
+
+<details>
+<summary>Other Images (Customer App UI & Booking Flow)</summary>
+
+| Home (AC & Appliance) | Home (Electrician) | Home (Painting) | Home (Helping Hand) |
+| :---: | :---: | :---: | :---: |
+| ![Home AC](docs/screenshots/customer-home-ac.jpg) | ![Home Electrician](docs/screenshots/customer-home-electrician.jpg) | ![Home Painting](docs/screenshots/customer-home-painting.jpg) | ![Home Helping Hand](docs/screenshots/customer-home-helping-hand.jpg) |
+
+| Review Booking | Completed Bookings | Cancelled Bookings | Customer Login |
+| :---: | :---: | :---: | :---: |
+| ![Review Booking](docs/screenshots/customer-review-booking.jpg) | ![Completed Bookings](docs/screenshots/customer-completed-bookings.jpg) | ![Cancelled Bookings](docs/screenshots/customer-cancelled-bookings.jpg) | ![Customer Login](docs/screenshots/customer-login.jpg) |
+
+</details>
+
+---
+
 ## 🚀 Key Features
 
 ### 1. 🔐 Authentication & Session Management
